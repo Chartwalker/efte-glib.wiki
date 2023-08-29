@@ -1,6 +1,6 @@
 Wie bei allen meinen Projekten ist die Doku immer in deutscher Sprache, nur der Code ist in englicher Sprache. Es kann aber jeder durch den Google Tanslator die Doku in jede andere Sprache automatisch übersetzt bekommen.
 
-Hier clicken für Übersetzungswünsche.
+[Hier clicken für Übersetzungswünsche.](https://github-com.translate.goog/Chartwalker/efte-gui/wiki/Willkommen?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp)
 
 ## Abstract
 
