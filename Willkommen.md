@@ -12,7 +12,9 @@ Das ging so 1-2 Tage und was ich alles an mehr oder weniger geglückten Ausnahme
 
 Ich muss gestehen, daß ich aus er ANSI-C-Welt komme und das Thema Oop gerne vermeide, aber auch die ANSI-C-Welt hat ihre gruseligen Luken, dort schreit es zwar nicht, aber die sind voller Fallstricke - kein Entkommen, wenn man zu tief reingerät, also das gleiche Elend wie in der Oop, nur in grün.
 
-**Genau das alles gerade zu ziehen ist hier Thema.**
+Nicht umebaut werden soll das Thema ncurses, weil die Version soll schon auch auf der Console laufen und auch als Git-Editor.
+
+**Genau das alles zu behandeln ist hier Thema.**
 
 
 
